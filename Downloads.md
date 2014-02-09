@@ -6,4 +6,4 @@ atomic_ops library source releases available for downloading:
 * [libatomic_ops-7.2alpha6.tar.gz](http://www.ivmaisoft.com/atomic_ops/download/libatomic_ops-7.2alpha6.tar.gz)
 * [libatomic_ops-7.2d.tar.gz](http://www.ivmaisoft.com/atomic_ops/download/libatomic_ops-7.2d.tar.gz)
 * [libatomic_ops-7.2e.tar.gz](http://www.ivmaisoft.com/atomic_ops/download/libatomic_ops-7.2e.tar.gz) [previous stable version, rev. E]
-* [libatomic_ops-7.4.tar.gz](http://www.ivmaisoft.com/atomic_ops/download/libatomic_ops-7.4.tar.gz) [recent stable version]
+* [libatomic_ops-7.4.0.tar.gz](http://www.ivmaisoft.com/atomic_ops/download/libatomic_ops-7.4.0.tar.gz) [recent stable version]

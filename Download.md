@@ -7,3 +7,5 @@ atomic_ops library releases available for downloading:
 * [libatomic_ops-7.2d.tar.gz](http://www.ivmaisoft.com/atomic_ops/download/libatomic_ops-7.2d.tar.gz)
 * [libatomic_ops-7.2e.tar.gz](http://www.ivmaisoft.com/atomic_ops/download/libatomic_ops-7.2e.tar.gz) [previous stable version, rev. E]
 * [libatomic_ops-7.4.0.tar.gz](http://www.ivmaisoft.com/atomic_ops/download/libatomic_ops-7.4.0.tar.gz) [recent stable version]
+
+See also BDWGC site: http://www.hboehm.info/gc/

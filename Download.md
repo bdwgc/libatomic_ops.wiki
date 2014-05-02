@@ -1,11 +1,13 @@
 atomic_ops library releases available for downloading:
-* [libatomic_ops-1.0.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-1.le 0.tar.gz)
+* [libatomic_ops-1.0.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-1.0.tar.gz)
 * [libatomic_ops-1.1.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-1.1.tar.gz)
 * [libatomic_ops-1.2.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-1.2.tar.gz)
 * [libatomic_ops-7.2alpha6.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2alpha6.tar.gz)
 * [libatomic_ops-7.2.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2.tar.gz)
 * [libatomic_ops-7.2d.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2d.tar.gz)
-* [libatomic_ops-7.2e.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2e.tar.gz) [previous stable version, rev. E]
-* [libatomic_ops-7.4.0.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.4.0.tar.gz) [recent stable version]
+* [libatomic_ops-7.2e.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2e.tar.gz)
+* [libatomic_ops-7.2f.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2f.tar.gz) [previous stable version, rev. F]
+* [libatomic_ops-7.4.0.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.4.0.tar.gz)
+* [libatomic_ops-7.4.2.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.4.2.tar.gz) [recent stable version]
 
 See also BDWGC site: http://www.hboehm.info/gc/

@@ -1,15 +1,16 @@
-atomic_ops library releases available for downloading:
-* [libatomic_ops-1.0.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-1.0.tar.gz)
-* [libatomic_ops-1.1.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-1.1.tar.gz)
-* [libatomic_ops-1.2.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-1.2.tar.gz)
-* [libatomic_ops-7.2alpha6.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2alpha6.tar.gz)
-* [libatomic_ops-7.2.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2.tar.gz)
-* [libatomic_ops-7.2d.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2d.tar.gz)
-* [libatomic_ops-7.2e.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2e.tar.gz)
-* [libatomic_ops-7.2f.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.2f.tar.gz)
+atomic_ops library releases available for downloading (distribution tarballs):
+* [libatomic_ops-1.0.tar.gz](https://github.com/ivmai/libatomic_ops/files/991053/libatomic_ops-1.0.tar.gz)
+* [libatomic_ops-1.1.tar.gz](https://github.com/ivmai/libatomic_ops/files/991060/libatomic_ops-1.1.tar.gz)
+* [libatomic_ops-1.2.tar.gz](https://github.com/ivmai/libatomic_ops/files/991063/libatomic_ops-1.2.tar.gz)
+* [libatomic_ops-7.2alpha6.tar.gz](https://github.com/ivmai/libatomic_ops/files/991069/libatomic_ops-7.2alpha6.tar.gz)
+* [libatomic_ops-7.2.tar.gz](https://github.com/ivmai/libatomic_ops/files/991071/libatomic_ops-7.2.tar.gz)
+* [libatomic_ops-7.2d.tar.gz](https://github.com/ivmai/libatomic_ops/files/991084/libatomic_ops-7.2d.tar.gz)
+* [libatomic_ops-7.2e.tar.gz](https://github.com/ivmai/libatomic_ops/files/991090/libatomic_ops-7.2e.tar.gz)
+* [libatomic_ops-7.2f.tar.gz](https://github.com/ivmai/libatomic_ops/files/991092/libatomic_ops-7.2f.tar.gz)
 * [libatomic_ops-7.2g.tar.gz](https://github.com/ivmai/libatomic_ops/files/991000/libatomic_ops-7.2g.tar.gz) - recent "legacy" release (rev. G)
-* [libatomic_ops-7.4.0.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.4.0.tar.gz)
-* [libatomic_ops-7.4.2.tar.gz](http://www.ivmaisoft.com/_bin/atomic_ops/libatomic_ops-7.4.2.tar.gz)
+* [libatomic_ops-7.3alpha2.tar.gz](https://github.com/ivmai/libatomic_ops/files/991100/libatomic_ops-7.3alpha2.tar.gz)
+* [libatomic_ops-7.4.0.tar.gz](https://github.com/ivmai/libatomic_ops/files/991106/libatomic_ops-7.4.0.tar.gz)
+* [libatomic_ops-7.4.2.tar.gz](https://github.com/ivmai/libatomic_ops/files/991111/libatomic_ops-7.4.2.tar.gz)
 * [libatomic_ops-7.4.4.tar.gz](https://github.com/ivmai/libatomic_ops/files/990958/libatomic_ops-7.4.4.tar.gz) - recent "stable" release
 
 Legend:

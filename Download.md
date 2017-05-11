@@ -1,4 +1,4 @@
-atomic_ops library releases available for downloading (distribution tarballs):
+atomic_ops library [releases](https://github.com/ivmai/libatomic_ops/releases) available for downloading (distribution tarballs):
 * [libatomic_ops-1.0.tar.gz](https://github.com/ivmai/libatomic_ops/files/991053/libatomic_ops-1.0.tar.gz)
 * [libatomic_ops-1.1.tar.gz](https://github.com/ivmai/libatomic_ops/files/991060/libatomic_ops-1.1.tar.gz)
 * [libatomic_ops-1.2.tar.gz](https://github.com/ivmai/libatomic_ops/files/991063/libatomic_ops-1.2.tar.gz)

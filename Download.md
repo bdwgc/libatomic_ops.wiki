@@ -8,7 +8,7 @@ atomic_ops library [releases](https://github.com/ivmai/libatomic_ops/releases) a
 * [libatomic_ops-7.2e.tar.gz](https://github.com/ivmai/libatomic_ops/files/991090/libatomic_ops-7.2e.tar.gz)
 * [libatomic_ops-7.2f.tar.gz](https://github.com/ivmai/libatomic_ops/files/991092/libatomic_ops-7.2f.tar.gz)
 * [libatomic_ops-7.2g.tar.gz](https://github.com/ivmai/libatomic_ops/files/991000/libatomic_ops-7.2g.tar.gz)
-* [libatomic_ops-7.2h.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.2h/libatomic_ops-7.2h.tar.gz) - recent "legacy" release (rev. H)
+* [libatomic_ops-7.2h.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.2h/libatomic_ops-7.2h.tar.gz) - recent legacy release (rev. H)
 * [libatomic_ops-7.3alpha2.tar.gz](https://github.com/ivmai/libatomic_ops/files/991100/libatomic_ops-7.3alpha2.tar.gz)
 * [libatomic_ops-7.4.0.tar.gz](https://github.com/ivmai/libatomic_ops/files/991106/libatomic_ops-7.4.0.tar.gz)
 * [libatomic_ops-7.4.2.tar.gz](https://github.com/ivmai/libatomic_ops/files/991111/libatomic_ops-7.4.2.tar.gz)
@@ -19,6 +19,6 @@ atomic_ops library [releases](https://github.com/ivmai/libatomic_ops/releases) a
 Legend:
 * stable release - the one recommended for use by default
 * legacy release - the one recommended if client S/W cannot be easily ported to use the stable one
-* experimental release - the one that includes recent features, optimizations, widest range of supported platforms but might be not stable (nor tested) enough for the production-level S/W
+* experimental release - technology preview, the release that includes all the recent features, optimizations, widest range of supported platforms but might be not stable (nor tested) enough for the production-level S/W
 
 See also BDWGC site: http://www.hboehm.info/gc/

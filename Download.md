@@ -22,6 +22,6 @@ Legend:
 * legacy release - the one recommended if client S/W cannot be easily ported to use the stable one
 * experimental release - technology preview, the release that includes all the recent features, optimizations, widest range of supported platforms but might be not stable (nor tested) enough for the production-level S/W
 
-The tarballs are also duplicated on [BDWGC site](http://www.hboehm.info/gc/gc_source) and [here](http://www.ivmaisoft.com/_bin/atomic_ops/)
+The tarballs are also duplicated on [BDWGC site](http://www.hboehm.info/gc/gc_source) and [here](http://www.ivmaisoft.com/_bin/atomic_ops/).
 
 Downloads [counter](http://www.somsubhra.com/github-release-stats/?username=ivmai&repository=libatomic_ops) per release.

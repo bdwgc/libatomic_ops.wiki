@@ -27,3 +27,4 @@ The tarballs are also duplicated on [BDWGC site](http://www.hboehm.info/gc/gc_so
 Useful libatomic_ops external links:
 * [ABI tracker](https://abi-laboratory.pro/tracker/timeline/libatomic_ops/)
 * [Downloads counter](http://www.somsubhra.com/github-release-stats/?username=ivmai&repository=libatomic_ops)
+* [SHA/Whirlpool checksums](https://gitweb.gentoo.org/repo/gentoo.git/tree/dev-libs/libatomic_ops/Manifest)

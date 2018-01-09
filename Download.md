@@ -33,6 +33,7 @@ Useful libatomic_ops external links:
 * [Downloads counter](http://www.somsubhra.com/github-release-stats/?username=ivmai&repository=libatomic_ops)
 * [SHA/Whirlpool checksums](https://gitweb.gentoo.org/repo/gentoo.git/tree/dev-libs/libatomic_ops/Manifest)
 * ["Beyond Linux From Scratch" tutorial](http://www.linuxfromscratch.org/blfs/view/svn/general/libatomic_ops.html)
+* [Repology](https://repology.org/metapackage/libatomic-ops/packages)
 * [FreeBSD "FreshPorts"](https://www.freshports.org/devel/libatomic_ops/)
 * [Homebrew libraries](https://libraries.io/homebrew/libatomicops/) (another [online package browser](http://braumeister.org/formula/libatomic_ops))
 * [Linux *-devel packages](https://pkgs.org/download/libatomic_ops-devel)

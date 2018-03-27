@@ -19,7 +19,8 @@ atomic_ops library [releases](https://github.com/ivmai/libatomic_ops/releases) a
 * [libatomic_ops-7.4.8.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.8/libatomic_ops-7.4.8.tar.gz)
 * [libatomic_ops-7.4.10.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.10/libatomic_ops-7.4.10.tar.gz) - recent v7.4.x release
 * [libatomic_ops-7.6.0.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.0/libatomic_ops-7.6.0.tar.gz)
-* [libatomic_ops-7.6.2.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.2/libatomic_ops-7.6.2.tar.gz) - **recent stable release**
+* [libatomic_ops-7.6.2.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.2/libatomic_ops-7.6.2.tar.gz)
+* [libatomic_ops-7.6.4.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.4/libatomic_ops-7.6.4.tar.gz) - **recent stable release**
 
 Legend:
 * stable release - the one recommended for use by default

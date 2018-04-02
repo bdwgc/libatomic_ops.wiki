@@ -37,6 +37,7 @@ Useful libatomic_ops external links:
 * [Homebrew libraries](https://libraries.io/homebrew/libatomicops/) (another [online package browser](http://braumeister.org/formula/libatomic_ops))
 * [Launchpad](https://launchpad.net/ubuntu/+source/libatomic-ops/)
 * [Linux *-devel packages](https://pkgs.org/download/libatomic_ops-devel)
+* [OSU OpenSourceLab](https://ftp.osuosl.org/pub/blfs/conglomeration/libatomic/) (download mirror)
 * [Repology](https://repology.org/metapackage/libatomic-ops/packages)
 * [RPM resource](https://rpmfind.net/linux/rpm2html/search.php?query=libatomic_ops) ([*-devel](https://rpmfind.net/linux/rpm2html/search.php?query=libatomic_ops-devel))
 * [SHA/Whirlpool checksums](https://gitweb.gentoo.org/repo/gentoo.git/tree/dev-libs/libatomic_ops/Manifest)

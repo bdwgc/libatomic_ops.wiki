@@ -18,12 +18,14 @@ atomic_ops library [releases](https://github.com/ivmai/libatomic_ops/releases) a
 * [libatomic_ops-7.4.6.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.6/libatomic_ops-7.4.6.tar.gz) 
 * [libatomic_ops-7.4.8.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.8/libatomic_ops-7.4.8.tar.gz)
 * [libatomic_ops-7.4.10.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.10/libatomic_ops-7.4.10.tar.gz) (MD5: 47dcc36e1f77ab0efdee5d99888b3ffe)
-* [libatomic_ops-7.4.12.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.12/libatomic_ops-7.4.12.tar.gz) (MD5: de23547fde569e0b1a4e325acd753058) - recent v7.4.x release
+* [libatomic_ops-7.4.12.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.12/libatomic_ops-7.4.12.tar.gz) (MD5: de23547fde569e0b1a4e325acd753058)
+* [libatomic_ops-7.4.14.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.14/libatomic_ops-7.4.14.tar.gz) (MD5: 274e69f4a661b2139c5c5d1b76e35553) - recent v7.4.x release
 * [libatomic_ops-7.6.0.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.0/libatomic_ops-7.6.0.tar.gz)
 * [libatomic_ops-7.6.2.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.2/libatomic_ops-7.6.2.tar.gz)
 * [libatomic_ops-7.6.4.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.4/libatomic_ops-7.6.4.tar.gz) (MD5: 493859ecc543ca52b96926df97b7907c)
 * [libatomic_ops-7.6.6.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.6/libatomic_ops-7.6.6.tar.gz) (MD5: 4514d85d14e21af05d59877c9ded5abc)
-* [libatomic_ops-7.6.8.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.8/libatomic_ops-7.6.8.tar.gz) (MD5: 99128f05e3e3f4e0cd39aa23f23bbe0c) - **recent stable** release
+* [libatomic_ops-7.6.8.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.8/libatomic_ops-7.6.8.tar.gz) (MD5: 99128f05e3e3f4e0cd39aa23f23bbe0c)
+* [libatomic_ops-7.6.10.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.10/libatomic_ops-7.6.10.tar.gz) (MD5: 90a78a84d9c28ce11f331c25289bfbd0) - **recent stable** release
 
 Legend:
 * stable release - the one recommended for use by default

@@ -10,7 +10,8 @@ atomic_ops library [releases](https://github.com/ivmai/libatomic_ops/releases) a
 * [libatomic_ops-7.2f.tar.gz](https://github.com/ivmai/libatomic_ops/files/991092/libatomic_ops-7.2f.tar.gz)
 * [libatomic_ops-7.2g.tar.gz](https://github.com/ivmai/libatomic_ops/files/991000/libatomic_ops-7.2g.tar.gz)
 * [libatomic_ops-7.2h.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.2h/libatomic_ops-7.2h.tar.gz)
-* [libatomic_ops-7.2i.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.2i/libatomic_ops-7.2i.tar.gz) (MD5: 0f2d7395163d3393779fc64ca6a5ed49) - recent legacy release
+* [libatomic_ops-7.2i.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.2i/libatomic_ops-7.2i.tar.gz) (MD5: 0f2d7395163d3393779fc64ca6a5ed49)
+* [libatomic_ops-7.2j.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.2j/libatomic_ops-7.2j.tar.gz) (MD5: 2b27b696c4c5bd7e29bb62160edabbcc) - recent legacy release
 * [libatomic_ops-7.3alpha2.tar.gz](https://github.com/ivmai/libatomic_ops/files/991100/libatomic_ops-7.3alpha2.tar.gz)
 * [libatomic_ops-7.4.0.tar.gz](https://github.com/ivmai/libatomic_ops/files/991106/libatomic_ops-7.4.0.tar.gz)
 * [libatomic_ops-7.4.2.tar.gz](https://github.com/ivmai/libatomic_ops/files/991111/libatomic_ops-7.4.2.tar.gz)
@@ -19,13 +20,15 @@ atomic_ops library [releases](https://github.com/ivmai/libatomic_ops/releases) a
 * [libatomic_ops-7.4.8.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.8/libatomic_ops-7.4.8.tar.gz)
 * [libatomic_ops-7.4.10.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.10/libatomic_ops-7.4.10.tar.gz) (MD5: 47dcc36e1f77ab0efdee5d99888b3ffe)
 * [libatomic_ops-7.4.12.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.12/libatomic_ops-7.4.12.tar.gz) (MD5: de23547fde569e0b1a4e325acd753058)
-* [libatomic_ops-7.4.14.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.14/libatomic_ops-7.4.14.tar.gz) (MD5: 274e69f4a661b2139c5c5d1b76e35553) - recent v7.4.x release
+* [libatomic_ops-7.4.14.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.14/libatomic_ops-7.4.14.tar.gz) (MD5: 274e69f4a661b2139c5c5d1b76e35553)
+* [libatomic_ops-7.4.16.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.4.16/libatomic_ops-7.4.16.tar.gz) (MD5: f75f3c5487e0a02f5fd43dbe20e4803c) - recent v7.4.x release
 * [libatomic_ops-7.6.0.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.0/libatomic_ops-7.6.0.tar.gz)
 * [libatomic_ops-7.6.2.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.2/libatomic_ops-7.6.2.tar.gz)
 * [libatomic_ops-7.6.4.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.4/libatomic_ops-7.6.4.tar.gz) (MD5: 493859ecc543ca52b96926df97b7907c)
 * [libatomic_ops-7.6.6.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.6/libatomic_ops-7.6.6.tar.gz) (MD5: 4514d85d14e21af05d59877c9ded5abc)
 * [libatomic_ops-7.6.8.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.8/libatomic_ops-7.6.8.tar.gz) (MD5: 99128f05e3e3f4e0cd39aa23f23bbe0c)
-* [libatomic_ops-7.6.10.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.10/libatomic_ops-7.6.10.tar.gz) (MD5: 90a78a84d9c28ce11f331c25289bfbd0) - **recent stable** release
+* [libatomic_ops-7.6.10.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.10/libatomic_ops-7.6.10.tar.gz) (MD5: 90a78a84d9c28ce11f331c25289bfbd0)
+* [libatomic_ops-7.6.12.tar.gz](https://github.com/ivmai/libatomic_ops/releases/download/v7.6.12/libatomic_ops-7.6.12.tar.gz) (MD5: 0b0b88da4bde5dd770daea3146e78359) - **recent stable** release
 
 Legend:
 * stable release - the one recommended for use by default

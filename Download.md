@@ -46,7 +46,7 @@ The tarballs are also duplicated on [BDWGC site](https://www.hboehm.info/gc/gc_s
 
 Useful libatomic_ops external links:
 * [ABI tracker](https://abi-laboratory.pro/tracker/timeline/libatomic_ops/)
-* [Downloads counter](https://tooomm.github.io/github-release-stats/?username=ivmai&repository=libatomic_ops)
+* [Downloads counter](https://tooomm.github.io/github-release-stats/?username=bdwgc&repository=libatomic_ops)
 * ["Beyond Linux From Scratch" tutorial](http://www.linuxfromscratch.org/blfs/view/svn/general/libatomic_ops.html)
 * [FreeBSD "FreshPorts"](https://www.freshports.org/devel/libatomic_ops/)
 * [Homebrew libraries](https://libraries.io/homebrew/libatomicops/)

@@ -8,6 +8,7 @@ Useful libatomic_ops external links:
 * [Introduction by DeepWiki](https://deepwiki.com/bdwgc/libatomic_ops)
 * [Launchpad](https://launchpad.net/ubuntu/+source/libatomic-ops/)
 * [Linux *-devel packages](https://pkgs.org/download/libatomic_ops-devel)
+* [Microsoft VC package manager](https://vcpkg.io/en/package/libatomic-ops)
 * [OSU OpenSourceLab](https://ftp.osuosl.org/pub/blfs/conglomeration/libatomic/) (download mirror)
 * [Repology](https://repology.org/metapackage/libatomic-ops/packages)
 * [RPM resource](https://rpmfind.net/linux/rpm2html/search.php?query=libatomic_ops) ([*-devel](https://rpmfind.net/linux/rpm2html/search.php?query=libatomic_ops-devel))

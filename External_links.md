@@ -2,6 +2,7 @@ Useful libatomic_ops external links:
 * [ABI tracker](https://abi-laboratory.pro/tracker/timeline/libatomic_ops/)
 * [Downloads counter](https://tooomm.github.io/github-release-stats/?username=bdwgc&repository=libatomic_ops)
 * ["Beyond Linux From Scratch" tutorial](http://www.linuxfromscratch.org/blfs/view/svn/general/libatomic_ops.html)
+* [Conan C/C++ package manager](https://conan.io/center/recipes/libatomic_ops)
 * [FreeBSD "FreshPorts"](https://www.freshports.org/devel/libatomic_ops/)
 * [Homebrew libraries](https://libraries.io/homebrew/libatomicops/)
 * [Introduction by DeepWiki](https://deepwiki.com/bdwgc/libatomic_ops)

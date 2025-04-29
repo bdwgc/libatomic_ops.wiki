@@ -4,7 +4,7 @@ Useful libatomic_ops external links:
 * ["Beyond Linux From Scratch" tutorial](http://www.linuxfromscratch.org/blfs/view/svn/general/libatomic_ops.html)
 * [FreeBSD "FreshPorts"](https://www.freshports.org/devel/libatomic_ops/)
 * [Homebrew libraries](https://libraries.io/homebrew/libatomicops/)
-* [Introduction to libatomic_ops by DeepWiki](https://deepwiki.com/bdwgc/libatomic_ops)
+* [Introduction by DeepWiki](https://deepwiki.com/bdwgc/libatomic_ops)
 * [Launchpad](https://launchpad.net/ubuntu/+source/libatomic-ops/)
 * [Linux *-devel packages](https://pkgs.org/download/libatomic_ops-devel)
 * [OSU OpenSourceLab](https://ftp.osuosl.org/pub/blfs/conglomeration/libatomic/) (download mirror)

@@ -36,7 +36,8 @@ atomic_ops library [releases](https://github.com/bdwgc/libatomic_ops/releases) a
 * [libatomic_ops-7.6.16.tar.gz](https://github.com/bdwgc/libatomic_ops/releases/download/v7.6.16/libatomic_ops-7.6.16.tar.gz) (MD5: 27a2aef8ee847703219192554e205fbe) - recent legacy v7.6.x release
 * [libatomic_ops-7.8.0.tar.gz](https://github.com/bdwgc/libatomic_ops/releases/download/v7.8.0/libatomic_ops-7.8.0.tar.gz) (MD5: a7e51e8041c3e60c298c037b2789c3fa)
 * [libatomic_ops-7.8.2.tar.gz](https://github.com/bdwgc/libatomic_ops/releases/download/v7.8.2/libatomic_ops-7.8.2.tar.gz) (MD5: d07b3d8369d7f9efdca59f7501dd1117)
-* [libatomic_ops-7.8.4.tar.gz](https://github.com/bdwgc/libatomic_ops/releases/download/v7.8.4/libatomic_ops-7.8.4.tar.gz) (MD5: e32047636a32bb9b1d3429965b949dbb) - **recent stable** release
+* [libatomic_ops-7.8.4.tar.gz](https://github.com/bdwgc/libatomic_ops/releases/download/v7.8.4/libatomic_ops-7.8.4.tar.gz) (MD5: e32047636a32bb9b1d3429965b949dbb) - recent legacy v7.8.x release
+* [libatomic_ops-7.10.0.tar.gz](https://github.com/bdwgc/libatomic_ops/releases/download/v7.10.0/libatomic_ops-7.10.0.tar.gz) (MD5: 1de9631daa0781a8c5a8457053d57cf0) - **recent stable** release
 
 Legend:
 * stable release - the one recommended for use by default
